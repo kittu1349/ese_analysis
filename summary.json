@@ -1,0 +1,617 @@
+{
+  "n_questions": 1012,
+  "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "topic_by_year": {
+    "2017": {
+      "paper1": {
+        "ad_circuits": 19.5,
+        "basic_electronics": 24.4,
+        "network": 14.6,
+        "basic_electrical": 29.3,
+        "measurements": 12.2
+      },
+      "n_paper1": 41,
+      "paper2": {
+        "comm_systems": 26.9,
+        "control": 25.0,
+        "advanced_electronics": 7.7,
+        "em_fields": 23.1,
+        "advanced_comm": 5.8,
+        "computer": 9.6,
+        "REVIEW": 1.9
+      },
+      "n_paper2": 52,
+      "all": {
+        "ad_circuits": 8.6,
+        "basic_electronics": 10.8,
+        "network": 6.5,
+        "basic_electrical": 12.9,
+        "measurements": 5.4,
+        "comm_systems": 15.1,
+        "control": 14.0,
+        "advanced_electronics": 4.3,
+        "em_fields": 12.9,
+        "advanced_comm": 3.2,
+        "computer": 5.4,
+        "REVIEW": 1.1
+      }
+    },
+    "2018": {
+      "paper1": {
+        "materials": 12.2,
+        "measurements": 31.7,
+        "ad_circuits": 19.5,
+        "basic_electronics": 14.6,
+        "basic_electrical": 12.2,
+        "network": 9.8
+      },
+      "n_paper1": 41,
+      "paper2": {
+        "comm_systems": 27.8,
+        "control": 27.8,
+        "computer": 9.3,
+        "em_fields": 16.7,
+        "advanced_electronics": 3.7,
+        "REVIEW": 5.6,
+        "advanced_comm": 9.3
+      },
+      "n_paper2": 54,
+      "all": {
+        "materials": 5.3,
+        "measurements": 13.7,
+        "ad_circuits": 8.4,
+        "basic_electronics": 6.3,
+        "basic_electrical": 5.3,
+        "network": 4.2,
+        "comm_systems": 15.8,
+        "control": 15.8,
+        "computer": 5.3,
+        "em_fields": 9.5,
+        "advanced_electronics": 2.1,
+        "REVIEW": 3.2,
+        "advanced_comm": 5.3
+      }
+    },
+    "2019": {
+      "paper1": {
+        "basic_electronics": 16.7,
+        "basic_electrical": 14.6,
+        "network": 8.3,
+        "materials": 14.6,
+        "measurements": 16.7,
+        "ad_circuits": 16.7,
+        "REVIEW": 12.5
+      },
+      "n_paper1": 48,
+      "paper2": {
+        "comm_systems": 23.9,
+        "advanced_electronics": 23.9,
+        "em_fields": 10.9,
+        "control": 15.2,
+        "computer": 8.7,
+        "REVIEW": 15.2,
+        "advanced_comm": 2.2
+      },
+      "n_paper2": 46,
+      "all": {
+        "basic_electronics": 8.5,
+        "basic_electrical": 7.4,
+        "network": 4.3,
+        "materials": 7.4,
+        "measurements": 8.5,
+        "ad_circuits": 8.5,
+        "REVIEW": 13.8,
+        "comm_systems": 11.7,
+        "advanced_electronics": 11.7,
+        "em_fields": 5.3,
+        "control": 7.4,
+        "computer": 4.3,
+        "advanced_comm": 1.1
+      }
+    },
+    "2020": {
+      "paper1": {
+        "basic_electronics": 10.6,
+        "ad_circuits": 27.7,
+        "basic_electrical": 12.8,
+        "materials": 14.9,
+        "measurements": 21.3,
+        "REVIEW": 2.1,
+        "network": 10.6
+      },
+      "n_paper1": 47,
+      "paper2": {
+        "comm_systems": 32.8,
+        "control": 24.6,
+        "computer": 4.9,
+        "em_fields": 18.0,
+        "advanced_electronics": 11.5,
+        "REVIEW": 8.2
+      },
+      "n_paper2": 61,
+      "all": {
+        "basic_electronics": 4.6,
+        "ad_circuits": 12.0,
+        "basic_electrical": 5.6,
+        "materials": 6.5,
+        "measurements": 9.3,
+        "REVIEW": 5.6,
+        "network": 4.6,
+        "comm_systems": 18.5,
+        "control": 13.9,
+        "computer": 2.8,
+        "em_fields": 10.2,
+        "advanced_electronics": 6.5
+      }
+    },
+    "2021": {
+      "paper1": {
+        "basic_electrical": 26.7,
+        "basic_electronics": 33.3,
+        "REVIEW": 2.2,
+        "materials": 11.1,
+        "ad_circuits": 8.9,
+        "network": 6.7,
+        "measurements": 11.1
+      },
+      "n_paper1": 45,
+      "paper2": {
+        "comm_systems": 21.9,
+        "advanced_electronics": 10.9,
+        "REVIEW": 10.9,
+        "em_fields": 26.6,
+        "control": 18.8,
+        "computer": 7.8,
+        "advanced_comm": 3.1
+      },
+      "n_paper2": 64,
+      "all": {
+        "basic_electrical": 11.0,
+        "basic_electronics": 13.8,
+        "REVIEW": 7.3,
+        "materials": 4.6,
+        "ad_circuits": 3.7,
+        "network": 2.8,
+        "measurements": 4.6,
+        "comm_systems": 12.8,
+        "advanced_electronics": 6.4,
+        "em_fields": 15.6,
+        "control": 11.0,
+        "computer": 4.6,
+        "advanced_comm": 1.8
+      }
+    },
+    "2022": {
+      "paper1": {
+        "REVIEW": 3.8,
+        "ad_circuits": 25.0,
+        "basic_electrical": 15.4,
+        "materials": 21.2,
+        "basic_electronics": 9.6,
+        "network": 13.5,
+        "measurements": 11.5
+      },
+      "n_paper1": 52,
+      "paper2": {
+        "comm_systems": 21.4,
+        "control": 16.1,
+        "em_fields": 17.9,
+        "REVIEW": 12.5,
+        "computer": 17.9,
+        "advanced_electronics": 8.9,
+        "advanced_comm": 5.4
+      },
+      "n_paper2": 56,
+      "all": {
+        "REVIEW": 8.3,
+        "ad_circuits": 12.0,
+        "basic_electrical": 7.4,
+        "materials": 10.2,
+        "basic_electronics": 4.6,
+        "network": 6.5,
+        "measurements": 5.6,
+        "comm_systems": 11.1,
+        "control": 8.3,
+        "em_fields": 9.3,
+        "computer": 9.3,
+        "advanced_electronics": 4.6,
+        "advanced_comm": 2.8
+      }
+    },
+    "2023": {
+      "paper1": {
+        "basic_electronics": 27.3,
+        "ad_circuits": 6.8,
+        "REVIEW": 6.8,
+        "basic_electrical": 18.2,
+        "materials": 13.6,
+        "network": 22.7,
+        "measurements": 4.5
+      },
+      "n_paper1": 44,
+      "paper2": {
+        "comm_systems": 29.6,
+        "control": 18.5,
+        "computer": 22.2,
+        "em_fields": 18.5,
+        "advanced_electronics": 5.6,
+        "advanced_comm": 5.6
+      },
+      "n_paper2": 54,
+      "all": {
+        "basic_electronics": 12.2,
+        "ad_circuits": 3.1,
+        "REVIEW": 3.1,
+        "basic_electrical": 8.2,
+        "materials": 6.1,
+        "network": 10.2,
+        "measurements": 2.0,
+        "comm_systems": 16.3,
+        "control": 10.2,
+        "computer": 12.2,
+        "em_fields": 10.2,
+        "advanced_electronics": 3.1,
+        "advanced_comm": 3.1
+      }
+    },
+    "2024": {
+      "paper1": {
+        "REVIEW": 13.6,
+        "basic_electrical": 29.5,
+        "materials": 13.6,
+        "basic_electronics": 20.5,
+        "ad_circuits": 9.1,
+        "network": 6.8,
+        "measurements": 6.8
+      },
+      "n_paper1": 44,
+      "paper2": {
+        "comm_systems": 27.8,
+        "control": 13.0,
+        "computer": 18.5,
+        "em_fields": 22.2,
+        "advanced_electronics": 9.3,
+        "advanced_comm": 9.3
+      },
+      "n_paper2": 54,
+      "all": {
+        "REVIEW": 6.1,
+        "basic_electrical": 13.3,
+        "materials": 6.1,
+        "basic_electronics": 9.2,
+        "ad_circuits": 4.1,
+        "network": 3.1,
+        "measurements": 3.1,
+        "comm_systems": 15.3,
+        "control": 7.1,
+        "computer": 10.2,
+        "em_fields": 12.2,
+        "advanced_electronics": 5.1,
+        "advanced_comm": 5.1
+      }
+    },
+    "2025": {
+      "paper1": {
+        "ad_circuits": 28.9,
+        "basic_electrical": 15.6,
+        "materials": 15.6,
+        "REVIEW": 8.9,
+        "basic_electronics": 17.8,
+        "network": 8.9,
+        "measurements": 4.4
+      },
+      "n_paper1": 45,
+      "paper2": {
+        "comm_systems": 20.8,
+        "control": 18.8,
+        "computer": 20.8,
+        "em_fields": 22.9,
+        "advanced_electronics": 4.2,
+        "advanced_comm": 10.4,
+        "REVIEW": 2.1
+      },
+      "n_paper2": 48,
+      "all": {
+        "ad_circuits": 14.0,
+        "basic_electrical": 7.5,
+        "materials": 7.5,
+        "REVIEW": 5.4,
+        "basic_electronics": 8.6,
+        "network": 4.3,
+        "measurements": 2.2,
+        "comm_systems": 10.8,
+        "control": 9.7,
+        "computer": 10.8,
+        "em_fields": 11.8,
+        "advanced_electronics": 2.2,
+        "advanced_comm": 5.4
+      }
+    },
+    "2026": {
+      "paper1": {
+        "basic_electronics": 15.7,
+        "basic_electrical": 15.7,
+        "materials": 17.6,
+        "ad_circuits": 17.6,
+        "measurements": 23.5,
+        "network": 7.8,
+        "REVIEW": 2.0
+      },
+      "n_paper1": 51,
+      "paper2": {
+        "comm_systems": 16.9,
+        "control": 15.4,
+        "computer": 21.5,
+        "em_fields": 13.8,
+        "advanced_electronics": 15.4,
+        "advanced_comm": 10.8,
+        "REVIEW": 6.2
+      },
+      "n_paper2": 65,
+      "all": {
+        "basic_electronics": 6.9,
+        "basic_electrical": 6.9,
+        "materials": 7.8,
+        "ad_circuits": 7.8,
+        "measurements": 10.3,
+        "network": 3.4,
+        "REVIEW": 4.3,
+        "comm_systems": 9.5,
+        "control": 8.6,
+        "computer": 12.1,
+        "em_fields": 7.8,
+        "advanced_electronics": 8.6,
+        "advanced_comm": 6.0
+      }
+    }
+  },
+  "marks_by_topic": {
+    "REVIEW": {
+      "name": "REVIEW",
+      "questions": 59,
+      "with_marks": 32,
+      "total_marks": 403,
+      "avg_marks": 12.59
+    },
+    "ad_circuits": {
+      "name": "Analog & Digital Circuits",
+      "questions": 83,
+      "with_marks": 59,
+      "total_marks": 822,
+      "avg_marks": 13.93
+    },
+    "advanced_comm": {
+      "name": "Advanced Communication Topics",
+      "questions": 34,
+      "with_marks": 23,
+      "total_marks": 249,
+      "avg_marks": 10.83
+    },
+    "advanced_electronics": {
+      "name": "Advanced Electronics Topics",
+      "questions": 56,
+      "with_marks": 33,
+      "total_marks": 422,
+      "avg_marks": 12.79
+    },
+    "basic_electrical": {
+      "name": "Basic Electrical Engineering",
+      "questions": 86,
+      "with_marks": 73,
+      "total_marks": 937,
+      "avg_marks": 12.84
+    },
+    "basic_electronics": {
+      "name": "Basic Electronics Engineering",
+      "questions": 86,
+      "with_marks": 57,
+      "total_marks": 774,
+      "avg_marks": 13.58
+    },
+    "comm_systems": {
+      "name": "Analog & Digital Communication Systems",
+      "questions": 138,
+      "with_marks": 70,
+      "total_marks": 840,
+      "avg_marks": 12.0
+    },
+    "computer": {
+      "name": "Computer Organization & Architecture",
+      "questions": 78,
+      "with_marks": 48,
+      "total_marks": 635,
+      "avg_marks": 13.23
+    },
+    "control": {
+      "name": "Control Systems",
+      "questions": 107,
+      "with_marks": 52,
+      "total_marks": 682,
+      "avg_marks": 13.12
+    },
+    "em_fields": {
+      "name": "Electromagnetics",
+      "questions": 106,
+      "with_marks": 67,
+      "total_marks": 938,
+      "avg_marks": 14.0
+    },
+    "materials": {
+      "name": "Materials Science",
+      "questions": 63,
+      "with_marks": 43,
+      "total_marks": 484,
+      "avg_marks": 11.26
+    },
+    "measurements": {
+      "name": "Electronic Measurements & Instrumentation",
+      "questions": 66,
+      "with_marks": 39,
+      "total_marks": 546,
+      "avg_marks": 14.0
+    },
+    "network": {
+      "name": "Network Theory",
+      "questions": 50,
+      "with_marks": 38,
+      "total_marks": 524,
+      "avg_marks": 13.79
+    }
+  },
+  "qtype_topic": {
+    "derivation": {
+      "basic_electronics": 7,
+      "computer": 2,
+      "em_fields": 6,
+      "ad_circuits": 1,
+      "control": 5,
+      "advanced_comm": 1,
+      "basic_electrical": 3,
+      "comm_systems": 9,
+      "materials": 2,
+      "REVIEW": 2,
+      "advanced_electronics": 1
+    },
+    "design": {
+      "ad_circuits": 6,
+      "REVIEW": 1,
+      "comm_systems": 5,
+      "computer": 3,
+      "basic_electronics": 4,
+      "basic_electrical": 1,
+      "em_fields": 3,
+      "advanced_electronics": 2,
+      "control": 3
+    },
+    "drawing": {
+      "ad_circuits": 8,
+      "control": 13,
+      "materials": 4,
+      "basic_electronics": 5,
+      "comm_systems": 10,
+      "computer": 2,
+      "REVIEW": 4,
+      "network": 3,
+      "advanced_comm": 2,
+      "advanced_electronics": 1,
+      "basic_electrical": 2,
+      "measurements": 1
+    },
+    "numerical": {
+      "basic_electronics": 45,
+      "ad_circuits": 32,
+      "network": 30,
+      "basic_electrical": 54,
+      "measurements": 22,
+      "comm_systems": 64,
+      "control": 35,
+      "advanced_electronics": 11,
+      "em_fields": 68,
+      "advanced_comm": 12,
+      "materials": 21,
+      "REVIEW": 24,
+      "computer": 14
+    },
+    "theoretical": {
+      "ad_circuits": 36,
+      "basic_electronics": 25,
+      "network": 17,
+      "measurements": 43,
+      "basic_electrical": 26,
+      "comm_systems": 50,
+      "control": 51,
+      "advanced_electronics": 41,
+      "em_fields": 29,
+      "computer": 57,
+      "advanced_comm": 19,
+      "REVIEW": 28,
+      "materials": 36
+    }
+  },
+  "topic_trend_pct_per_year": {
+    "REVIEW": -0.0,
+    "ad_circuits": -0.05,
+    "advanced_comm": 0.28,
+    "advanced_electronics": -0.03,
+    "basic_electrical": -0.03,
+    "basic_electronics": -0.01,
+    "comm_systems": -0.46,
+    "computer": 0.98,
+    "control": -0.65,
+    "em_fields": -0.01,
+    "materials": 0.18,
+    "measurements": -0.51,
+    "network": -0.08
+  },
+  "paper_split": {
+    "REVIEW": {
+      "paper1": 24,
+      "paper2": 35
+    },
+    "ad_circuits": {
+      "paper1": 83,
+      "paper2": 0
+    },
+    "advanced_comm": {
+      "paper1": 0,
+      "paper2": 34
+    },
+    "advanced_electronics": {
+      "paper1": 0,
+      "paper2": 56
+    },
+    "basic_electrical": {
+      "paper1": 86,
+      "paper2": 0
+    },
+    "basic_electronics": {
+      "paper1": 86,
+      "paper2": 0
+    },
+    "comm_systems": {
+      "paper1": 0,
+      "paper2": 138
+    },
+    "computer": {
+      "paper1": 0,
+      "paper2": 78
+    },
+    "control": {
+      "paper1": 0,
+      "paper2": 107
+    },
+    "em_fields": {
+      "paper1": 0,
+      "paper2": 106
+    },
+    "materials": {
+      "paper1": 63,
+      "paper2": 0
+    },
+    "measurements": {
+      "paper1": 66,
+      "paper2": 0
+    },
+    "network": {
+      "paper1": 50,
+      "paper2": 0
+    }
+  },
+  "findings": [
+    "Rising by question share: Computer Organization & Architecture (+1.0%/yr), Advanced Communication Topics (+0.3%/yr), Materials Science (+0.2%/yr)",
+    "Falling by question share: Control Systems (-0.7%/yr), Electronic Measurements & Instrumentation (-0.5%/yr), Analog & Digital Communication Systems (-0.5%/yr)",
+    "Paper 1 vs 2 split (counts): Analog & Digital Communication Systems 0/138, Control Systems 0/107, Electromagnetics 0/106, Basic Electrical Engineering 86/0, Basic Electronics Engineering 86/0, Analog & Digital Circuits 83/0",
+    "Marks coverage: 634/1012 subparts; highest mark load: Electromagnetics."
+  ]
+}
